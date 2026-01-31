@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Projects/FinanC/cmake-build-debug",
+  "command": "C:\\Users\\Kacper\\AppData\\Local\\Programs\\CLion\\bin\\mingw\\bin\\gcc.exe -g -std=gnu11 -fdiagnostics-color=always -o CMakeFiles\\FinanC.dir\\main.c.obj -c C:\\Projects\\FinanC\\main.c",
+  "file": "C:/Projects/FinanC/main.c",
+  "output": "C:/Projects/FinanC/cmake-build-debug/CMakeFiles/FinanC.dir/main.c.obj"
+}
+]
